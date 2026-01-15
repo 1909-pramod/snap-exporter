@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "cloud-file-transfer"
+version = "0.1.0"
+description = "script to transfer files from snapchat to gdrive"
+authors = ["Pramod J <pramod1909j@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.3.3"
+google-auth-oauthlib = "^1.2.3"
+google-api-python-client = "^2.188.0"
+bs4 = "^0.0.2"
+dotenv = "^0.9.9"
+lxml = "^6.0.2"
+html5lib = "^1.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
